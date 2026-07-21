@@ -167,7 +167,7 @@ Bachelor of Science in Information Technology
 Major in Information Management
 
 GitHub:
-https://github.com/yourusername
+https://github.com/bossecho
 
 ---
 
